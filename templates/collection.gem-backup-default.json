@@ -1,0 +1,146 @@
+{
+  "sections": {
+    "banner": {
+      "type": "banner",
+      "blocks": {
+        "full_width-1": {
+          "type": "full_width",
+          "settings": {
+            "desktop_image_height": "450px",
+            "mobile_image_height": "350px",
+            "media_type": "image",
+            "label": "",
+            "heading": "ELEVATE YOUR STYLE: THE LACE COLLECTION",
+            "text": "<p>Discover exquisite fashion collections that redefine elegance and showcase your unique style.<\/p>",
+            "button_text": "",
+            "button_url": "\/",
+            "button_aria": "",
+            "image_border_width": 1,
+            "image_border_indent": 10,
+            "external_video_url_desktop": "",
+            "external_video_url_mobile": "",
+            "content_alignment": "center",
+            "content_alignment_mobile": "center",
+            "block_alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "full_width-1"
+      ],
+      "settings": {
+        "section_background": "#222222",
+        "content_background": "",
+        "enable_glass_effect": false,
+        "text_color": "#ffffff",
+        "link_color": "#d33636",
+        "button_background": "#ffffff",
+        "button_color": "#000000",
+        "button_border": "#ffffff",
+        "button_background_hover": "#000000",
+        "button_color_hover": "#ffffff",
+        "button_border_hover": "#ffffff",
+        "overlay": "",
+        "image_border_color": "#ffffff",
+        "container_width": "1952px",
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 30,
+        "offset_top_mobile": 10,
+        "offset_bottom_mobile": 20
+      }
+    },
+    "plp-template": {
+      "type": "collection-template",
+      "settings": {
+        "show_img": false,
+        "show_description": true,
+        "text_position": "inside_image",
+        "show_grid_selector": true,
+        "show_color_swatch_in_filters": true,
+        "filters_type": "sidebar",
+        "paginate_by": 16,
+        "pagination_type": "pagination",
+        "promo_collections": [],
+        "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5) 100%)",
+        "banner_image_text": "#ffffff",
+        "container_width": "1432px",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 60,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 30
+      }
+    },
+    "image-with-text": {
+      "type": "image-with-text",
+      "settings": {
+        "image_position": "left",
+        "text_alignment": "left",
+        "content_vertical_alignment": "center",
+        "two_images_layout": "double_vertical",
+        "heading": "Style Redefined: Unleash Your Wardrobe Wonders at The Lace",
+        "subheading": "",
+        "text_content": "<p>Elevate your fashion game with The Lace, where trend meets comfort. Explore an exclusive collection of chic and timeless pieces that effortlessly blend fashion-forward designs with unparalleled quality. From casual essentials to statement pieces, discover a world of style that speaks to your unique personality. Step into The Lace and transform every moment into a runway-worthy experience.<\/p>",
+        "button_label": "Show more",
+        "button_aria_label": "Show more",
+        "button_url": "\/",
+        "button_style": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 50,
+        "offset_bottom_desktop": 50,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "reviews": {
+      "type": "reviews",
+      "blocks": {
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "review_author_name": "Jennifer",
+            "review_author_role": "Photographer",
+            "review_text": "Absolutely love the trendy selections! The quality is top-notch, and the prices are surprisingly affordable."
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "review_author_name": "Tracy",
+            "review_author_role": "Model",
+            "review_text": "Fantastic customer service! The staff went above and beyond to help me find the perfect outfit for a special occasion. Will definitely be back!"
+          }
+        },
+        "review_3": {
+          "type": "review",
+          "settings": {
+            "review_author_name": "Ali",
+            "review_author_role": "",
+            "review_text": "This store is a fashionista's dream! The styles are so chic and diverse, making it easy to find something for every mood and occasion."
+          }
+        }
+      },
+      "block_order": [
+        "review_1",
+        "review_2",
+        "review_3"
+      ],
+      "settings": {
+        "layout": "small-product",
+        "heading": "Reviews",
+        "enable_autoplay": false,
+        "autoplay_speed": 5,
+        "container_width": "inherit",
+        "offset_top_desktop": 50,
+        "offset_bottom_desktop": 80,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "plp-template",
+    "image-with-text",
+    "reviews"
+  ]
+}

@@ -1,0 +1,138 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "banner",
+      "blocks": {
+        "full_width-1": {
+          "type": "full_width",
+          "settings": {
+            "desktop_image_height": "450px",
+            "mobile_image_height": "350px",
+            "media_type": "image",
+            "label": "",
+            "heading": "ELEVATE YOUR STYLE: THE LACE COLLECTION",
+            "text": "<p>Discover exquisite fashion collections that redefine elegance and showcase your unique style.</p>",
+            "button_text": "",
+            "button_url": "/",
+            "button_aria": "",
+            "image_border_width": 1,
+            "image_border_indent": 10,
+            "external_video_url_desktop": "",
+            "external_video_url_mobile": "",
+            "content_alignment": "center",
+            "content_alignment_mobile": "center",
+            "block_alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "full_width-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_background": "#222222",
+        "content_background": "",
+        "enable_glass_effect": false,
+        "text_color": "#ffffff",
+        "link_color": "#d33636",
+        "button_background": "#ffffff",
+        "button_color": "#000000",
+        "button_border": "#ffffff",
+        "button_background_hover": "#000000",
+        "button_color_hover": "#ffffff",
+        "button_border_hover": "#ffffff",
+        "overlay": "",
+        "image_border_color": "#ffffff",
+        "container_width": "1952px",
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 30,
+        "offset_top_mobile": 10,
+        "offset_bottom_mobile": 20
+      }
+    },
+    "plp-template": {
+      "type": "collection-template",
+      "settings": {
+        "show_breadcrumbs": true,
+        "show_img": false,
+        "show_description": true,
+        "text_position": "inside_image",
+        "show_grid_selector": true,
+        "show_color_swatch_in_filters": true,
+        "filters_type": "sidebar",
+        "paginate_by": 16,
+        "pagination_type": "pagination",
+        "promo_collections": [],
+        "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5) 100%)",
+        "banner_image_text": "#ffffff",
+        "container_width": "1432px",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 60,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 30
+      }
+    },
+    "reviews": {
+      "type": "reviews",
+      "blocks": {
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "review_author_name": "Marcus T., 28 — New York",
+            "review_author_role": "Sales Manager",
+            "review_text": "Honestly didn't expect much when I ordered these. Put them on the first day and immediately noticed the difference. The height boost is real — and the best part is nobody can tell. Wore them to work, wore them out. People just responded differently. Can't explain it but something shifted. These are my everyday shoe now.",
+            "product": "montara-sport-walker"
+          }
+        },
+        "review_3tV8Nj": {
+          "type": "review",
+          "settings": {
+            "review_author_name": "Dylan M., 26 — Los Angeles",
+            "review_author_role": "Marketing Coordinator",
+            "review_text": "Saw the ads, was skeptical. Ordered anyway. First time wearing them to the office I got a comment I'd never gotten before — a colleague asked if I'd been working out. Nothing changed except the shoes. The white goes with literally everything. These are my go-to now",
+            "product": "montaro-black"
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "review_author_name": "Ryan C., 29 —  Austin",
+            "review_author_role": "Project Manager",
+            "review_text": "Hard to explain but since wearing these, days just go my way more. Conversations at work feel easier, people seem more receptive. I just feel more in it. Comfort is insane too — wear them all day without thinking about it. Best purchase I've made in a while.",
+            "product": "montaro-black"
+          }
+        }
+      },
+      "block_order": [
+        "review_1",
+        "review_3tV8Nj",
+        "review_2"
+      ],
+      "settings": {
+        "layout": "small-product",
+        "heading": "Reviews",
+        "enable_autoplay": false,
+        "autoplay_speed": 5,
+        "container_width": "inherit",
+        "offset_top_desktop": 50,
+        "offset_bottom_desktop": 80,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "plp-template",
+    "reviews"
+  ]
+}

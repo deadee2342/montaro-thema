@@ -1,0 +1,69 @@
+{
+	"sections": {
+		"blog": {
+			"type": "blog-template",
+			"blocks": {
+				"article_1": {
+					"type": "article",
+					"settings": {}
+				}
+			},
+			"block_order": [
+				"article_1"
+			],
+			"settings": {
+				"paginate_by": 9,
+				"pagination_type": "pagination",
+				"lazy_load_button_type": "secondary",
+				"show_filter_by_tag": true,
+				"container_width": "inherit",
+				"offset_top_desktop": 24,
+				"offset_bottom_desktop": 48,
+				"offset_top_mobile": 16,
+				"offset_bottom_mobile": 32
+			}
+		},
+		"product-tabs": {
+			"type": "product-tabs",
+			"blocks": {
+				"product-tabs-tab-1": {
+					"type": "tab",
+					"settings": {
+						"heading": "Best sellers"
+					}
+				},
+				"product-tabs-tab-2": {
+					"type": "tab",
+					"settings": {
+						"heading": "New Arrivals"
+					}
+				},
+				"product-tabs-tab-3": {
+					"type": "tab",
+					"settings": {
+						"heading": "On sale"
+					}
+				}
+			},
+			"block_order": [
+				"product-tabs-tab-1",
+				"product-tabs-tab-2",
+				"product-tabs-tab-3"
+			],
+			"settings": {
+				"heading": "Shop by categories",
+				"label": "",
+				"text": "",
+				"container_width": "inherit",
+				"offset_top_desktop": 50,
+				"offset_bottom_desktop": 50,
+				"offset_top_mobile": 30,
+				"offset_bottom_mobile": 30
+			}
+		}
+	},
+	"order": [
+		"blog",
+		"product-tabs"
+	]
+}
